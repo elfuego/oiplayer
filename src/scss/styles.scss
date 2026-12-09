@@ -59,7 +59,11 @@ figure.oiplayer {
   display: inline-block;
   margin: 0;
   padding: 0;
-  font: 400 1rem/1 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font:
+    400 1rem/1 "Helvetica Neue",
+    Helvetica,
+    Arial,
+    sans-serif;
   font-size: var(--oiplayer-font-size, 1rem);
   background-color: var(--oiplayer-figure-background-color);
   height: var(--oiplayer-height, auto);
@@ -86,7 +90,9 @@ figure.oiplayer {
       box-shadow: var(--oiplayer-box-shadow);
       margin: 0 1rem 1rem 1rem;
       width: calc(100% - 2rem);
-      transition: opacity 0.35s, transform 0.35s;
+      transition:
+        opacity 0.35s,
+        transform 0.35s;
 
       &[data-show="show"] {
         opacity: 1;
@@ -112,6 +118,12 @@ figure.oiplayer {
     &[data-preview="hidden"] {
       display: none;
     }
+  }
+
+  img,
+  video {
+    width: 100%;
+    height: 100%;
   }
 
   &:fullscreen {
@@ -191,7 +203,11 @@ figure.oiplayer {
 
 /* ### example html ### */
 body.oiplayer-example {
-  font: 400 1rem/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font:
+    400 1rem/1.4 "Helvetica Neue",
+    Helvetica,
+    Arial,
+    sans-serif;
   background-color: #efefef;
   line-height: 1.4em;
 
@@ -219,6 +235,10 @@ body.oiplayer-example {
 
   .license {
     display: block;
-    font: 400 1rem/1 "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font:
+      400 1rem/1 "Helvetica Neue",
+      Helvetica,
+      Arial,
+      sans-serif;
   }
 }

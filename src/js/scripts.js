@@ -10,5 +10,5 @@ const docReady = (cb) => {
 
 docReady(() => {
   const media = document.querySelectorAll("video, audio");
-  media?.forEach((el) => new OIPlayer(el, { controls: `top` }));
+  media?.forEach((el) => new OIPlayer(el, { controls: "top", width: "100%", height: 'auto' }));
 });
