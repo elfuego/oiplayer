@@ -270,16 +270,18 @@ class OIPlayer {
   }
 
   /**
-   * Sets height and width as css var's of `figure.oiplayer` based
-   * on sizes of video player, default audio player size or its included image.
+   * Sets `--oiplayer-height` and `--oiplayer-width` on `figure.oiplayer`.
+   * Config values (`width`, `height`) are passed on as CSS values, e.g. `"100%"`.
+   * Without config the media's attributes, poster or defaults are used, in pixels.
    *
-   * @param {number} height in pixels
-   * @param {number} width in pixels
    * @memberof OIPlayer
    */
   setHeightWidth() {
-    this.figure.style.setProperty("--oiplayer-height", `${this.height}px`);
-    this.figure.style.setProperty("--oiplayer-width", `${this.width}px`);
+    const height = this.config.height || `${this.height}px`;
+    const width = this.config.width || `${this.width}px`;
+
+    this.figure.style.setProperty("--oiplayer-height", height);
+    this.figure.style.setProperty("--oiplayer-width", width);
   }
 
   handlers() {
